@@ -1,1 +1,2 @@
 This is update file from second branch.
+Added new line.
